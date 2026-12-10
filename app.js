@@ -102,6 +102,17 @@ function filterProducts() {
     renderProducts(filtered);
 }
 
+// Dark Mode Toggle Logic
+const darkModeToggle = document.getElementById('dark-mode-toggle');
+darkModeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+    if (document.body.classList.contains('dark-mode')) {
+        darkModeToggle.textContent = '☀️ Light';
+    } else {
+        darkModeToggle.textContent = '🌙 Dark';
+    }
+});
+
 // AI Customer Support Chatbot Logic
 const chatBox = document.getElementById('chat-box');
 const chatInput = document.getElementById('chat-input');
