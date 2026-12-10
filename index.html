@@ -10,6 +10,9 @@
     <header>
         <div class="container header-container">
             <h1>🛍️ ShopEase</h1>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search products...">
+            </div>
             <nav>
                 <a href="#products">Products</a>
                 <a href="#cart" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
@@ -24,7 +27,15 @@
         </section>
 
         <section id="products" class="product-section">
-            <h2>Featured Products</h2>
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <div class="category-filters" id="category-filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="Electronics">Electronics</button>
+                    <button class="filter-btn" data-category="Office">Office</button>
+                    <button class="filter-btn" data-category="Accessories">Accessories</button>
+                </div>
+            </div>
             <div id="product-grid" class="product-grid">
                 <!-- Dynamically loaded products -->
             </div>
@@ -35,7 +46,7 @@
             <div id="cart-items">
                 <p>Your cart is empty.</p>
             </div>
-            <div class="cart-total">
+            <div class="cart-total" id="cart-total-container" style="display: none;">
                 <h3>Total: $<span id="cart-total-amount">0.00</span></h3>
                 <button id="checkout-btn" class="btn primary">Checkout</button>
             </div>
