@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Commerce Store - Public Project</title>
+    <title>ShopEase - E-Commerce & AI Assistant</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,6 +12,7 @@
             <h1>🛍️ ShopEase</h1>
             <nav>
                 <a href="#products">Products</a>
+                <a href="#support-section">Customer Support</a>
                 <a href="#cart" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
             </nav>
         </div>
@@ -19,14 +20,51 @@
 
     <main class="container">
         <section class="hero">
-            <h2>Welcome to ShopEase Public Store</h2>
-            <p>Discover amazing products at unbeatable prices.</p>
+            <h2>AI-Powered Shopping & Instant Support</h2>
+            <p>Discover products, chat with our Smart AI Agent, and manage your orders seamlessly.</p>
+        </section>
+
+        <!-- Search & Filter Bar -->
+        <section class="filter-section">
+            <input type="text" id="search-input" placeholder="Search products..." />
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="furniture">Furniture</option>
+            </select>
         </section>
 
         <section id="products" class="product-section">
             <h2>Featured Products</h2>
             <div id="product-grid" class="product-grid">
                 <!-- Dynamically loaded products -->
+            </div>
+        </section>
+
+        <!-- Customer Support & AI Agent Section -->
+        <section id="support-section" class="support-section">
+            <h2>🤖 AI Customer Support Agent</h2>
+            <p>Have questions about products, shipping, or returns? Ask our AI assistant instantly or check order status.</p>
+            
+            <div class="support-container">
+                <div class="chat-box" id="chat-box">
+                    <div class="chat-message ai">
+                        <strong>ShopEase AI:</strong> Hello! I am your virtual shopping assistant. How can I help you today?
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Type your question (e.g. shipping time, refund policy)..." />
+                    <button id="chat-send-btn" class="btn">Send</button>
+                </div>
+            </div>
+
+            <div class="order-tracker">
+                <h3>📦 Order Status Tracker</h3>
+                <div class="tracker-input-area">
+                    <input type="text" id="order-id-input" placeholder="Enter Order ID (e.g. ORD-1001)" />
+                    <button id="track-btn" class="btn">Track Order</button>
+                </div>
+                <div id="order-result" class="order-result"></div>
             </div>
         </section>
 
@@ -37,14 +75,14 @@
             </div>
             <div class="cart-total">
                 <h3>Total: $<span id="cart-total-amount">0.00</span></h3>
-                <button id="checkout-btn" class="btn primary">Checkout</button>
+                <button id="checkout-btn" class="btn primary">Proceed to Checkout</button>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 ShopEase Public Project. Licensed under Apache 2.0.</p>
+            <p>&copy; 2025 ShopEase Public Project. All rights reserved.</p>
         </div>
     </footer>
 
