@@ -1,0 +1,23 @@
+{
+  "name": "repo-doctor",
+  "version": "1.0.0",
+  "description": "Run one command on any repo to spot dead/unused files, missing .env vars, risky code patterns, and broken config—and generate a clean fix summary or patch.",
+  "bin": {
+    "repo-doctor": "./bin/cli.js",
+    "repomedic": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "repo-doctor",
+    "linter",
+    "security-scanner",
+    "health-check",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
