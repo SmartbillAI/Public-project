@@ -1,0 +1,12 @@
+{
+  "name": "public-project",
+  "version": "1.0.0",
+  "description": "ShopEase - E-Commerce & AI Assistant with Express Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
